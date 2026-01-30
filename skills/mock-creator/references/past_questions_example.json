@@ -1,0 +1,13 @@
+{
+  "exam_id": "example-exam-id",
+  "exam_date": "2024-12-09",
+  "questions": [
+    {
+      "question_number": "1",
+      "question_id": "example-exam-id-q1",
+      "question_text": "Example question text.",
+      "topic_ids": [],
+      "images": []
+    }
+  ]
+}

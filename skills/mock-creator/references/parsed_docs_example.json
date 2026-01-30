@@ -1,0 +1,14 @@
+{
+  "docs": [
+    {
+      "doc_id": "doc-1",
+      "title": "Example Textbook",
+      "sections": [
+        {
+          "section_id": "doc-1#s1",
+          "text": "Example paragraph about a specific topic."
+        }
+      ]
+    }
+  ]
+}
